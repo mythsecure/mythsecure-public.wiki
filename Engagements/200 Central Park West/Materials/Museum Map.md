@@ -1,0 +1,3 @@
+[https://web.archive.org/web/20240120063527/https://www.amnh.org/content/download/385996/5752508/file/english-map.pdf](https://web.archive.org/web/20240120063527/https://www.amnh.org/content/download/385996/5752508/file/english-map.pdf)
+
+This map is copyright of the American Museum of Natural History. The owners, users, and maintainers of this repository make no claims to it and have made no modifications.
